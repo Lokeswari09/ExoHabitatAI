@@ -231,6 +231,25 @@ def prepare_features(input_data):
     
     return X, expected_features
 
+@api_bp.route('/health', methods=['GET'])
+def health():
+    """
+    Health check endpoint for uptime monitoring and deployment probes.
+    """
+    db_status = db_manager.test_connection()
+    model, model_error = load_model()
+    status = 'ok' if db_status.get('status') == 'ok' and model is not None else 'degraded'
+    http_status = 200 if status == 'ok' else 503
+
+    return jsonify({
+        'status': status,
+        'service': 'exohabitat-ai',
+        'database': db_status,
+        'model_loaded': model is not None,
+        'model_error': model_error
+    }), http_status
+
+
 @api_bp.route('/predict', methods=['POST'])
 def predict():
     """
@@ -794,3 +813,5 @@ def health_check():
         'message': 'ExoHabitatAI API is running',
         'database': db_status
     }), 200
+
+
