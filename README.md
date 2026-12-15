@@ -1,4 +1,4 @@
-# 🌍 ExoHabitatAI
+# ExoHabitatAI
 
 **AI-Powered Exoplanet Habitability Prediction System**
 
@@ -11,7 +11,7 @@ A machine learning application that analyzes exoplanet data to predict habitabil
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#-overview)
 - [Features](#features)
@@ -30,88 +30,71 @@ A machine learning application that analyzes exoplanet data to predict habitabil
 
 ---
 
-## 📋 Overview
+## Overview
 
 ExoHabitatAI processes planetary and stellar parameters through trained ML models to classify and rank exoplanets based on habitability scores. The system uses NASA Exoplanet Archive data and custom habitability scoring algorithms.
 
 ### Features
 
-- 🤖 **Machine Learning**: Random Forest, XGBoost, Logistic Regression models
-- 🌐 **REST API**: Flask backend with prediction and ranking endpoints
-- 📊 **Dashboard**: Real-time visualizations with Plotly charts
-- 📈 **Habitability Scoring**: Custom HSI (Habitability Score Index) algorithm
-- 📄 **Export**: Download rankings as PDF or Excel reports
-- 🗄️ **Database**: PostgreSQL support with CSV fallback
-- ☁️ **Cloud Ready**: Deploy to Heroku or Render with one click
+- **Machine Learning**: Random Forest, XGBoost, Logistic Regression models
+- **REST API**: Flask backend with prediction and ranking endpoints
+- **Dashboard**: Real-time visualizations with Plotly charts
+- **Habitability Scoring**: Custom HSI (Habitability Score Index) algorithm
+- **Export**: Download rankings as PDF or Excel reports
+- **Database**: PostgreSQL support with CSV fallback
+- **Cloud Ready**: Deploy to Heroku or Render with one click
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 ExoHabitatAI/
-├── app.py                  # Flask application entry point
-├── config.py               # Configuration settings
-├── requirements.txt        # Python dependencies
-├── Procfile                # Heroku deployment
-├── render.yaml             # Render deployment
-├── runtime.txt             # Python version specification
-│
-├── api/                    # REST API module
-│   ├── __init__.py
-│   └── routes.py           # API endpoints
-│
-├── src/                    # Source modules
-│   ├── data_collection/    # Data fetching from NASA/Kaggle
-│   │   ├── __init__.py
-│   │   └── collector.py
-│   ├── preprocessing/      # Data cleaning & feature engineering
-│   │   ├── __init__.py
-│   │   ├── data_cleaning.py
-│   │   └── feature_engineering.py
-│   ├── ml/                 # Machine learning models
-│   │   ├── __init__.py
-│   │   ├── data_preparation.py
-│   │   └── train_models.py
-│   └── utils/              # Utility functions
-│       ├── __init__.py
-│       └── database.py     # Database manager (PostgreSQL/CSV)
-│
-├── data/                   # Data storage
-│   ├── exoplanets_full.csv # Complete dataset
-│   ├── processed/          # Cleaned data
-│   ├── raw/                # Original data
-│   └── models/             # Trained ML models (.pkl)
-│
-├── templates/              # Jinja2 HTML templates
-│   ├── index.html          # Home page
-│   ├── dashboard.html      # Analytics dashboard
-│   └── results.html        # Rankings page
-│
-├── static/                 # Static assets
-│   ├── css/style.css
-│   ├── js/main.js
-│   └── js/dashboard.js
-│
-├── visualization/          # Chart generation
-│   └── dashboard.py
-│
-├── scripts/                # Utility scripts
-│   ├── run_pipeline.py     # Full ML pipeline
-│   ├── predict_and_rank.py # Generate predictions
-│   ├── analyze_dataset.py  # Data analysis
-│   └── test_export.py      # Test exports
-│
-└── docs/                   # Documentation
-    ├── PROJECT_OVERVIEW.md
-    ├── QUICK_START.md
-    ├── HABITABILITY_SCORE_INDEX.md
-    └── EXPORT_GUIDE.md
+??? app.py                  # Flask application entry point
+??? config.py               # Configuration settings
+??? requirements.txt        # Python dependencies
+??? Procfile                # Heroku deployment
+??? render.yaml             # Render deployment
+??? runtime.txt             # Python version specification
+??? api/                    # REST API module
+?   ??? __init__.py
+?   ??? routes.py           # API endpoints
+??? src/                    # Source modules
+?   ??? data_collection/    # Data fetching from NASA/Kaggle
+?   ?   ??? __init__.py
+?   ?   ??? collector.py
+?   ??? preprocessing/      # Data cleaning & feature engineering
+?   ?   ??? __init__.py
+?   ?   ??? data_cleaning.py
+?   ?   ??? feature_engineering.py
+?   ??? ml/                 # Machine learning models
+?   ?   ??? __init__.py
+?   ?   ??? data_preparation.py
+?   ?   ??? train_models.py
+?   ??? utils/              # Utility functions
+?       ??? __init__.py
+?       ??? database.py     # Database manager (PostgreSQL/CSV)
+??? data/                   # Data storage
+?   ??? exoplanets_full.csv # Complete dataset
+?   ??? processed/          # Cleaned data
+?   ??? raw/                # Original data
+?   ??? models/             # Trained ML models (.pkl)
+??? templates/              # Jinja2 HTML templates
+?   ??? index.html          # Home page
+?   ??? dashboard.html      # Analytics dashboard
+?   ??? results.html        # Rankings page
+??? static/                 # Static assets
+?   ??? css/style.css
+?   ??? js/
+??? visualization/          # Chart generation
+??? scripts/                # Utility scripts
+??? tests/                  # Unit tests
+??? docs/                   # Documentation
 ```
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -153,8 +136,7 @@ Open your browser: **http://localhost:5000**
 
 ---
 
-## 💻 Usage
-
+## Usage
 ### Web Interface
 
 | Page | URL | Description |
@@ -172,7 +154,7 @@ Open your browser: **http://localhost:5000**
 
 ---
 
-## 📡 API Reference
+## API Reference
 
 ### Base URL
 
